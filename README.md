@@ -29,3 +29,8 @@ FRED lists the series as public domain, citation requested. Source releases can 
 ## Kaggle
 - [Analysis notebook](https://www.kaggle.com/code/farinamfoghi/u-s-wholesale-sales-and-inventory-eda)
 - [Reproducible dataset](https://www.kaggle.com/datasets/farinamfoghi/u-s-wholesale-sales-and-inventory-20242026)
+
+## Licensing
+
+- **Original analysis code:** the original executable code in `P01_Wholesale_Sales_Inventory.ipynb` is licensed under the [MIT License](LICENSE), copyright 2026 Farinam Foghi. You may reuse and modify that code under its terms. The license excludes notebook prose and outputs, datasets, images, and third-party code and dependencies (including Farinam Lab), which retain their respective terms.
+- **Data:** the bundled CSV is a snapshot of the U.S. Census Bureau/FRED series described above, not MIT-licensed project code. FRED lists these series as public domain, citation requested. The source attribution and provenance above continue to apply.
