@@ -14,7 +14,7 @@ These are descriptive, market-level results. The notebook explains the limitatio
 2. Install the dependencies with `python -m pip install -r requirements.txt`.
 3. Open `P01_Wholesale_Sales_Inventory.ipynb` in Jupyter Notebook and run all cells.
 
-The charts use my Python package [Farinam Lab](https://pypi.org/project/farinam-lab/). The package is installed without a version pin. All 54 code cells were executed in order in a fresh Python 3.12.16 process with Farinam Lab 0.1.6; this is a validation record, not a package version pin.
+The charts use my Python package [Farinam Lab](https://pypi.org/project/farinam-lab/). The package is installed without a version pin. All 54 code cells were independently executed in order in a fresh IPython process using Python 3.12.16 and Farinam Lab 0.5.0. The Kaggle notebook was also rerun successfully after the import compatibility update. This is a validation record, not a package version pin.
 
 ## Data
 The bundled CSV contains the snapshot used for the notebook: January 2024 through October 2026, monthly, seasonally adjusted, in nominal millions of USD. The series are from the U.S. Census Bureau's *Monthly Wholesale Trade: Sales and Inventories*, available via FRED:
